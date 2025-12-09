@@ -17,3 +17,13 @@
     width: 400px;
     height:450px;
 }
+
+.nav{
+    text-align: center;
+    font-size: 120px;
+}
+.nav a{
+    
+    color:black;
+    text-decoration: none;
+}
