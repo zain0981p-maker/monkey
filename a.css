@@ -1,29 +1,31 @@
 .monkey{
-    margin-top: 150px;
-    margin-left: 150px;
+    margin-top: 75px;
+    margin-left: 75px;
     justify-content: center;
     justify-items: center;
 }
 
 .m{
-    width:400px;
-    height:450px;
+    width:200px;
+    height:225px;
 }
 .n{
-    width: 400px;
-    height: 450px;
+    width: 200px;
+    height: 225px;
 }
 .k{
-    width: 400px;
-    height:450px;
+    width: 200px;
+    height:225px;
 }
 
 .nav{
     text-align: center;
-    font-size: 120px;
+    font-size: 60px;
 }
 .nav a{
     
     color:black;
     text-decoration: none;
+
+    
 }
